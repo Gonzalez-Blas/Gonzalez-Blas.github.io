@@ -50,17 +50,17 @@ redirect_from:
 
 ## Leadership, Memberships & Extracurriculars
 
-- **[Comillas Private Equity & Venture Capital Club](https://comillaspevcclub.es/)**  *VP & Board Member*
+- **[Comillas Private Equity & Venture Capital Club](https://comillaspevcclub.es/)** - *VP & Board Member*
   - Analyze investment deals, assess growth potential and risks, and develop financial models, gaining hands-on experience in PE/VC valuation and coordinating corporate visits.
-- **[Testudo Wealth Management](https://www.linkedin.com/company/testudo-wealth-management/)**  *Member*
+- **[Testudo Wealth Management](https://www.linkedin.com/company/testudo-wealth-management/)** - *Member*
   - Selected for a selective pan-European cohort focused on private banking, wealth management, and public equity research.
-- **Sora Capital A.C.**  *Portfolio Analyst* — *Feb 2025 – Aug 2026*
+- **Sora Capital A.C.**  *Portfolio Analyst* - *Feb 2025 – Aug 2026*
   - Conducted equity research, developed stock pitches, and applied financial analysis to drive strategic investment decisions within a student organization.
-- **[Nova Talent](https://www.novatalent.com/)**  *Member*
+- **[Nova Talent](https://www.novatalent.com/)** - *Member*
   - Member of the selective top-tier professional network connecting high-potential European talent with leading global institutions.
-- **Model United Nations (MUN) & ICADE Debate Club** — *Delegate & Member*
+- **Model United Nations (MUN) & ICADE Debate Club** - *Delegate & Member*
   - Strengthened public speaking, critical thinking, and persuasive argumentation through competitive debate simulations.
-- **[Unity Comillas](https://www.facebook.com/comillas.unity/)** — *Ex-President & Ex-Chairman*
+- **[Unity Comillas](https://www.facebook.com/comillas.unity/)** - *Ex-President & Ex-Chairman*
   - Organized and managed large-scale cultural, social, and networking events, connecting international and domestic students while fostering a diverse and inclusive university environment.
 
 
